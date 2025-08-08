@@ -1,0 +1,49 @@
+.hijab-page {
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.styles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.style-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.style-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.reviews-section {
+  margin-top: 30px;
+  padding: 15px;
+  background: #f8f8f8;
+  border-radius: 8px;
+}
+
+.review {
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}
+
+.add-review textarea {
+  width: 100%;
+  height: 80px;
+  margin-bottom: 10px;
+}
+
+.add-review select,
+.add-review button {
+  margin-right: 10px;
+  padding: 6px 10px;
+}
